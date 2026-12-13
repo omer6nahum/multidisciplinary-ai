@@ -13,10 +13,16 @@ authors:
       name: Faculty of Data and Decision Sciences, Technion, Israel
   - name: "Lotem Peled-Cohen*"
     affiliations:
-      name: "(*equal contribution)"
+      name: Faculty of Data and Decision Sciences, Technion, Israel
   - name: Mahmoud Jabarin
+    affiliations:
+      name: Faculty of Data and Decision Sciences, Technion, Israel
   - name: Maya Zadok
+    affiliations:
+      name: Faculty of Data and Decision Sciences, Technion, Israel
   - name: Roi Reichart
+    affiliations:
+      name: Faculty of Data and Decision Sciences, Technion, Israel
 
 bibliography: 2027-04-30-multidisciplinary-ai.bib
 toc:
@@ -29,6 +35,9 @@ toc:
   - name: "06. Closing: Beyond a Single Scientific Home"
   - name: Appendix
 ---
+<p style="font-size: 0.7em; color: #666;">
+  * Equal contribution
+</p>
 
 <a id="section-00"></a>
 
