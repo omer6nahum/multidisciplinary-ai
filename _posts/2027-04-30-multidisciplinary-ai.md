@@ -6,8 +6,24 @@ description: >-
 date: 2027-04-30
 future: true
 htmlwidgets: true
+
 authors:
-  - name: Anonymous
+  - name: "Omer Nahum*"
+    affiliations:
+      name: Faculty of Data and Decision Sciences, Technion, Israel
+  - name: "Lotem Peled-Cohen*"
+    affiliations:
+      name: Faculty of Data and Decision Sciences, Technion, Israel
+  - name: Mahmoud Jabarin
+    affiliations:
+      name: Faculty of Data and Decision Sciences, Technion, Israel
+  - name: Maya Zadok
+    affiliations:
+      name: Faculty of Data and Decision Sciences, Technion, Israel
+  - name: Roi Reichart
+    affiliations:
+      name: Faculty of Data and Decision Sciences, Technion, Israel
+
 bibliography: 2027-04-30-multidisciplinary-ai.bib
 toc:
   - name: 00. Intro
@@ -19,6 +35,9 @@ toc:
   - name: "06. Closing: Beyond a Single Scientific Home"
   - name: Appendix
 ---
+<p style="font-size: 0.85em; color: #666;">
+  * Equal contribution
+</p>
 
 <a id="section-00"></a>
 
@@ -308,7 +327,7 @@ Publication venues were classified according to their scope and scientific commu
 
 #### B.1. Survey instrument
 
-The survey was a Google Form with 15 numbered questions and took about five minutes to complete. A consent page opened the form, stating that participation was voluntary, that respondents could stop at any time, and that results would be reported in aggregate and seen only by the research team. The questions covered five topics: respondents’ background, their publishing experience, their reasons for choosing each venue type, how they see the AI and domain communities, and what would change their choice. The full questionnaire, including the definitions shown to respondents, is not linked here to preserve anonymity during review.
+The survey was a Google Form with 15 numbered questions and took about five minutes to complete. A consent page opened the form, stating that participation was voluntary, that respondents could stop at any time, and that results would be reported in aggregate and seen only by the research team. The questions covered five topics: respondents’ background, their publishing experience, their reasons for choosing each venue type, how they see the AI and domain communities, and what would change their choice. The full questionnaire, including all definitions presented to respondents, is available in [the original survey form](https://docs.google.com/forms/d/e/1FAIpQLSf_pOCVFjVZbHdLc9Sulo8-7K0RlrAXjls5lRT_qymddiGm_Q/viewform?usp=header).
 
 #### B.2. Recruitment and sample
 
