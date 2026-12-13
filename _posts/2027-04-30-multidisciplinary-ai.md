@@ -29,9 +29,6 @@ toc:
   - name: "06. Closing: Beyond a Single Scientific Home"
   - name: Appendix
 ---
-<p style="font-size: 0.85em; color: #666;">
-  * Equal contribution
-</p>
 
 <a id="section-00"></a>
 
