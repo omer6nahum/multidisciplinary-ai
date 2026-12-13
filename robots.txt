@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://omer6nahum.github.io/multidisciplinary-ai/sitemap.xml
