@@ -3,7 +3,7 @@ layout: distill
 title: "The Many Homes of Multidisciplinary AI: The Publication Dilemma and Scientific Exchange"
 description: >-
   As AI becomes increasingly intertwined with other sciences, multidisciplinary researchers face choices about where to publish and which scientific communities to reach. Analyzing approximately 312,000 papers across 42 venues (2017–2025), we find growing AI representation in scientific journals but a declining share of AI research linked to other disciplines within traditional AI venues; an exploratory survey also reveals a gap between researchers' sense of belonging to the AI community and their sense that its conferences value their work. We discuss the trade-offs involved in publication choices, ways researchers can maintain connections across communities and extend the reach of their findings beyond their publication venue, and how publication venues can foster scientific exchange in both directions.
-date: 2027-04-30
+date: 2026-12-01
 future: true
 htmlwidgets: true
 
@@ -13,16 +13,10 @@ authors:
       name: Faculty of Data and Decision Sciences, Technion, Israel
   - name: "Lotem Peled-Cohen*"
     affiliations:
-      name: Faculty of Data and Decision Sciences, Technion, Israel
+      name: "(*equal contribution)"
   - name: Mahmoud Jabarin
-    affiliations:
-      name: Faculty of Data and Decision Sciences, Technion, Israel
   - name: Maya Zadok
-    affiliations:
-      name: Faculty of Data and Decision Sciences, Technion, Israel
   - name: Roi Reichart
-    affiliations:
-      name: Faculty of Data and Decision Sciences, Technion, Israel
 
 bibliography: 2027-04-30-multidisciplinary-ai.bib
 toc:
