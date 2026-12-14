@@ -3,7 +3,7 @@ layout: distill
 title: "The Many Homes of Multidisciplinary AI: The Publication Dilemma and Scientific Exchange"
 description: >-
   As AI becomes increasingly intertwined with other sciences, multidisciplinary researchers face choices about where to publish and which scientific communities to reach. Analyzing approximately 312,000 papers across 42 venues (2017–2025), we find growing AI representation in scientific journals but a declining share of AI research linked to other disciplines within traditional AI venues; an exploratory survey also reveals a gap between researchers' sense of belonging to the AI community and their sense that its conferences value their work. We discuss the trade-offs involved in publication choices, ways researchers can maintain connections across communities and extend the reach of their findings beyond their publication venue, and how publication venues can foster scientific exchange in both directions.
-date: 2026-12-01
+date: 2026-12-01 (preprint)
 future: true
 htmlwidgets: true
 
@@ -35,7 +35,10 @@ toc:
   - name: "06. Closing: Beyond a Single Scientific Home"
   - name: Appendix
 ---
-<p style="font-size: 0.7em; color: #666;">
+<p style="font-size: 0.85em; font-style: italic; color: #666; margin-bottom: 4px;">
+  Under review at the ICLR 2027 Blog Track
+</p>
+<p style="font-size: 0.7em; color: #666; margin-top: 0;">
   * Equal contribution
 </p>
 
