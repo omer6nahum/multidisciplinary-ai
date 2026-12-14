@@ -35,15 +35,12 @@ toc:
   - name: "06. Closing: Beyond a Single Scientific Home"
   - name: Appendix
 ---
-<p style="font-size: 0.85em; font-style: italic; color: #666; margin-bottom: 4px;">
-  Under review at the ICLR 2027 Blog Track
-</p>
-<p style="font-size: 0.7em; color: #666; margin-top: 0;">
-  * Equal contribution
+<p style="font-size: 0.85em; color: #666; line-height: 1.5; margin: 0;">
+  <i>Under review at the ICLR 2027 Blog Track</i><br>
+  <span style="font-size: 0.8em;">* Equal contribution</span>
 </p>
 
 <a id="section-00"></a>
-
 ## 00. Intro
 
 Scientific gatherings and journals developed to serve complementary purposes. Meetings allowed researchers to present findings, discuss ideas, and interact directly with their peers. Journals provided a lasting written record that other researchers could read, examine, and build upon. Over time, publication venues acquired an additional role: publishing was no longer only about sharing knowledge, but also about earning recognition and establishing a place within a scientific community <d-cite key="Fyfe2022,incentives_misalignment_pnas2025"></d-cite>.
